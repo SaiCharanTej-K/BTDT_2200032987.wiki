@@ -30,3 +30,8 @@ All the video tutorials mentioned above can be accessed through the following
 [You can access videos by clicking here](https://drive.google.com/drive/folders/1-Ps6LBKWw-18FfKvnzy_70f1ZHQTA_Ve?usp=sharing)
 
  The videos are designed to walk you through each step in a clear and concise manner.
+
+
+## Author
+Developed by **Sai Charan Tej Katta**.  
+Contact: [2200032987@kluniversity.in](mailto:2200032987@kluniversity.in)
